@@ -16,7 +16,7 @@ namespace Hiring
 
     public class Round
     {
-        public int id, count, seconds, index, interval, cursor;
+        public int id, difficulty, count, seconds, index, interval, cursor;
         public double elapsed, wordStart;
         public List<Item> items = new List<Item>();
         public int[] digits, entered, right;
@@ -106,7 +106,8 @@ namespace Hiring
         public string L(string pair) => indonesian && pair.Contains("|") ?
             pair.Substring(pair.IndexOf('|') + 1) : pair.Split('|')[0];
         public string Name(int id) => L(Names[id]);
-        public string Level => L(new[]{"Easy|Mudah","Medium|Sedang","Hard|Sulit"}[level]);
+        public string LevelName(int difficulty) => L(new[]{"Easy|Mudah","Medium|Sedang","Hard|Sulit"}[difficulty]);
+        public string Level => LevelName(level);
         public Practice(bool id, int difficulty, string source, string english, int seed)
         {
             indonesian = id;
@@ -128,9 +129,25 @@ namespace Hiring
             return Mix(pack).ToList();
         }
 
+        // Story uses the same balanced pack but deals all three levels and a wildcard.
+        public List<Round> StoryExam()
+        {
+            var levels=Mix(new[]{0,1,2,rng.Next(3)});
+            return Shuffle().Select((id,i)=>new Practice(this,levels[i]).Create(id)).ToList();
+        }
+
+        Practice(Practice parent,int difficulty)
+        {
+            indonesian=parent.indonesian;
+            level=difficulty;
+            bank=parent.bank;
+            verbal=parent.verbal;
+            rng=parent.rng;
+        }
+
         public Round Create(int id)
         {
-            var r = new Round { id=id, count=Counts[id,level], seconds=Seconds[id,level] };
+            var r = new Round { id=id, difficulty=level, count=Counts[id,level], seconds=Seconds[id,level] };
             int n = r.count;
             if (r.Speed)
             {

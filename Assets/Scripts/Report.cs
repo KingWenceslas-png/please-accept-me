@@ -48,14 +48,15 @@ namespace Hiring
                 lines.Add(s);
             }
             var now=DateTime.Now;
-            Add($"{now:yyyy-MM-dd HH:mm}   /   {t.Level}   /   {alias}");
+            string mode=rounds.Any(r=>r.difficulty!=t.level)?L("Story / Mixed|Cerita / Campuran"):t.Level;
+            Add($"{now:yyyy-MM-dd HH:mm}   /   {mode}   /   {alias}");
             Add(L("Practice only. This is not a hiring decision or a diagnosis.|Hanya untuk latihan. Bukan keputusan rekrutmen atau diagnosis."));
             Add(Summary(t,rounds));
             foreach(var r in rounds) Add(t.Name(r.id)+"    "+Score(t,r));
             foreach(var r in rounds)
             {
                 Add("");
-                Add("----- "+t.Name(r.id).ToUpperInvariant()+$"    {r.elapsed:0} / {r.seconds} s -----");
+                Add("----- "+t.Name(r.id).ToUpperInvariant()+" / "+t.LevelName(r.difficulty)+$"    {r.elapsed:0} / {r.seconds} s -----");
                 Add(Score(t,r));
                 if(r.Speed)
                 {

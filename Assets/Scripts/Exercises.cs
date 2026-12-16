@@ -12,7 +12,7 @@ public sealed partial class Interview
         int id=r.id;
         string progress=r.Speed?L("Interval|Interval")+" "+(r.interval+1):L("Item|Soal")+" "+(r.index+1);
         Header(test.Name(id).ToUpperInvariant(),review?L("Review|Pembahasan")+(r.Speed?"":"    /    "+progress+" / "+r.count):
-            $"{progress} / {r.count}     •     {test.Level}");
+            $"{progress} / {r.count}     •     {test.LevelName(r.difficulty)}");
         if(!review){
             Color c=r.Remaining<=10?brick:ink;
             Center(651,77,132,68,Clock(r.Remaining),38,c,true);
@@ -142,7 +142,7 @@ public sealed partial class Interview
             float y=200+i*46;
             var rect=new Rect(80,y,797,42);
             Box(80,y,797,42,rect.Contains(Event.current.mousePosition)?yellow:tea,3);
-            Label(95,y,276,42,test.Name(r.id),20,ink);
+            Label(95,y,276,42,test.Name(r.id)+(rounds.Any(other=>other.difficulty!=test.level)?"  /  "+test.LevelName(r.difficulty):""),20,ink);
             Label(375,y,436,42,Report.Score(test,r),19,green);
             Icon(825,y+8,2,ink);
             if(Hit(rect)){current=r;current.index=0; page=Page.Review;}

@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // Dimensions are in metres in the orthographic stage. Every face has a flat normal.
-public sealed class Office
+public sealed partial class Office
 {
     readonly Dictionary<string,Material> paints = new Dictionary<string,Material>();
     readonly Dictionary<string,Mesh> forms = new Dictionary<string,Mesh>();
@@ -79,7 +79,7 @@ public sealed class Office
     public Office(Transform parent)
     {
         room=Group("Personnel department",parent,0,0,0);
-        camera=Group("Interview camera",room,0,2.8f,-16).gameObject.AddComponent<Camera>();
+        camera=Group("Interview camera",parent,0,2.8f,-16).gameObject.AddComponent<Camera>();
         camera.transform.rotation=Quaternion.Euler(10,0,0);
         camera.gameObject.AddComponent<AudioListener>();
         camera.orthographic=true;
@@ -126,7 +126,7 @@ public sealed class Office
             Oval(head,Hair,.34f*s,-.59f,-1.29f,.93f,.32f,.29f,-s*13);
             for(int j=0;j<3;j++) Oval(head,"a9553d",s*(.74f+j*.1f),-.73f+j*.072f,-1.02f,.044f,.066f,.052f);
         }
-        Oval(head,Hair,0,-.86f,-1.21f,.92f,.29f,.13f,-5);
+        mouth=Oval(head,Hair,0,-.86f,-1.21f,.92f,.29f,.13f,-5);
         Part(head,"fff6da",.08f,-.82f,-1.286f,.52f,.115f,.025f,-5);
         Oval(head,"ff8959",0,-.12f,-1.35f,.73f,.92f,.81f);
         Oval(head,"ffbd7f",-.11f,.016f,-1.727f,.19f,.12f,.03f);
@@ -145,13 +145,14 @@ public sealed class Office
         Drum(hand,"b83723",0,.1f,-.45f,.42f,.95f,.42f);
         Oval(hand,Rust,0,.59f,-.45f,.81f,.56f,.73f);
         for(int j=0;j<3;j++) Oval(hand,Skin,-.17f,.2f-j*.16f,-.65f,.69f,.21f,.32f);
+        BuildScenes(parent);
         Animate();
     }
 
     void Backdrop()
     {
-        Part(room,"316361",0,0,5,26,14,.24f);
-        for(int i=-10;i<=10;i++) Part(room,"295452",i,-1.1f,4.85f,.043f,10,.07f);
+        Part(room,"316361",0,0,5,60,30,.24f);
+        for(int i=-18;i<=18;i++) Part(room,"295452",i,0,4.85f,.043f,30,.07f);
         Part(room,Dark,4.21f,1.08f,4.5f,5.26f,5.62f,.28f);
         Part(room,"ffdd8d00",4.21f,1.08f,4.3f,4.91f,5.33f,.1f);
         for(int i=0;i<14;i++)
@@ -212,13 +213,11 @@ public sealed class Office
     }
 
     public void Stamp()=>hit=Time.unscaledTime;
-    public void Animate(bool paperwork=false)
+    public void Animate(bool paperwork=false,Hiring.Novel novel=null,float time=0,bool speaking=false)
     {
-        var pos=camera.transform.localPosition;
-        pos.x=Mathf.Lerp(pos.x,paperwork?-1.46f:0,1-Mathf.Exp(-10*Time.unscaledDeltaTime));
-        camera.transform.localPosition=pos;
-        camera.orthographicSize=4.05f*Mathf.Max(1,16f/9/camera.aspect);
+        Frame(paperwork,novel,time,speaking);
         float t=Time.unscaledTime;
+        mouth.localScale=new Vector3(.92f,.29f+(speaking?.18f*Mathf.Abs(Mathf.Sin(16*t)):0),.13f);
         float blink=Mathf.Clamp01(Mathf.Abs(Mathf.Repeat(t,4.1f)-3.6f)*10);
         foreach(var e in eyes) e.localScale=new Vector3(1,.06f+.94f*blink,1);
         float press=Mathf.Exp(-Mathf.Pow((t-hit-.22f)*10,2));

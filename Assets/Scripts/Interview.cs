@@ -7,7 +7,7 @@ using Hiring;
 
 public sealed partial class Interview : MonoBehaviour
 {
-    enum Page { Home, Plan, Brief, Play, Confirm, Pause, Results, Review, Files }
+    enum Page { Home, Plan, Brief, Play, Confirm, Pause, Results, Review, Files, Story, StoryPause }
     Page page;
     Practice test;
     List<int> pack=new List<int>{0,1};
@@ -48,6 +48,7 @@ public sealed partial class Interview : MonoBehaviour
         float[] ring=new float[bell.samples];
         for(int i=0;i<ring.Length;i++)ring[i]=.13f*Mathf.Sin(.125f*i)*Mathf.Exp(-i/3200f);
         bell.SetData(ring,0);
+        MakeStorySounds();
     }
     void Refresh()=>test=new Practice(bahasa,level,source,english,Guid.NewGuid().GetHashCode());
 
@@ -72,7 +73,9 @@ public sealed partial class Interview : MonoBehaviour
 
     void Update()
     {
-        office.Animate(page!=Page.Home);
+        UpdateStory();
+        bool paperView=page!=Page.Home && page!=Page.Story && page!=Page.StoryPause;
+        office.Animate(paperView,story,beatTime,speaking);
         if(page!=Page.Play && page!=Page.Confirm) return;
         int before=current.index, period=current.interval;
         current.Tick(Time.unscaledDeltaTime);
@@ -83,12 +86,14 @@ public sealed partial class Interview : MonoBehaviour
 
     void OnApplicationFocus(bool focused)
     {
+        if(!focused && page==Page.Story && story.beat==Beat.Breathe) PauseStory();
         if(!focused && (page==Page.Play || page==Page.Confirm)) page=Page.Pause;
     }
     void OnGUI()
     {
         float scale=Mathf.Min(Screen.width/(float)W,Screen.height/(float)H);
         GUI.matrix=Matrix4x4.TRS(new Vector3((Screen.width-W*scale)/2,(Screen.height-H*scale)/2),Quaternion.identity,Vector3.one*scale);
+        if(page==Page.Story || page==Page.StoryPause){DrawStory();return;}
         if(Event.current.type==EventType.Repaint)
             GUI.DrawTexture(new Rect(-1000,-1000,1000,2810),Texture2D.whiteTexture,ScaleMode.StretchToFill,true,0,ink,0,0);
         GUI.DrawTexture(new Rect(0,-1000,965,2810),fade);
@@ -117,6 +122,7 @@ public sealed partial class Interview : MonoBehaviour
             if(page==Page.Play) page=Page.Pause;
             else if(page==Page.Pause || page==Page.Confirm) Resume();
             else if(page==Page.Review) page=Page.Results;
+            else if(page==Page.Brief && story!=null) PauseStory();
             else if(page==Page.Brief) page=section==0?Page.Plan:Page.Pause;
             else page=Page.Home;
             return;
@@ -146,10 +152,11 @@ public sealed partial class Interview : MonoBehaviour
         Mark(88,73,ink);
         Label(132,49,470,44,L("GRIM & CO.    /    RECRUITMENT|GRIM & CO.    /    REKRUTMEN"),18,mint);
         Logo();
-        Label(87,455,599,57,L("Job test practice. Your dignity is optional.|Latihan psikotes kerja. Harga diri boleh menyusul."),23,paper);
-        if(Button(86,541,440,73,L("START PRACTICE|MULAI LATIHAN"),yellow,ink,32,0,true))page=Page.Plan;
-        if(Button(86,632,276,57,L("My reports|Laporan saya"),green,paper,22,1)) OpenFiles();
-        if(Button(376,632,150,57,L("Quit|Keluar"),ink,paper))Application.Quit();
+        Label(87,441,599,49,L("Job test practice. Your dignity is optional.|Latihan psikotes kerja. Harga diri boleh menyusul."),23,paper);
+        if(Button(86,501,440,63,L("STORY MODE|MODE CERITA"),yellow,ink,29,2,true))StartStory();
+        if(Button(86,577,440,61,L("PRACTICE ONLY|LATIHAN SAJA"),green,paper,27,0,true))page=Page.Plan;
+        if(Button(86,652,276,48,L("My reports|Laporan saya"),ink,paper,21,1)) OpenFiles();
+        if(Button(376,652,150,48,L("Quit|Keluar"),ink,paper))Application.Quit();
         if(Button(86,724,200,43,bahasa?"ID   /   English":"EN   /   Indonesia",ink,mint,18)){
             bahasa=!bahasa; PlayerPrefs.SetInt("id",bahasa?1:0); Refresh();
         }
@@ -212,14 +219,16 @@ public sealed partial class Interview : MonoBehaviour
     void Brief()
     {
         int id=current.id;
-        Header(test.Name(id).ToUpperInvariant(),L($"Module {section+1} of {rounds.Count}|Modul {section+1} dari {rounds.Count}")+"     /     "+test.Level);
+        Header(test.Name(id).ToUpperInvariant(),L($"Module {section+1} of {rounds.Count}|Modul {section+1} dari {rounds.Count}")+"     /     "+test.LevelName(current.difficulty));
         Label(80,213,794,66,id>=5&&id<=7?$"{current.count}  ×  {current.Period} s":current.count+L(" items   /   | soal   /   ")+Clock(current.seconds),43,green,true);
         Label(80,305,784,164,Instructions(id),27,ink);
         Box(80,504,794,105,tea);
         Label(103,512,744,85,(current.Speed?L("Keys 0–9 or the keypad.|Tombol 0–9 atau papan angka."):id==7?
             L("One word per cue.|Satu kata per stimulus."):L("Click an answer or press 1–4 (1–5 for Big Five).|Klik jawaban atau tekan 1–4 (1–5 untuk Big Five)."))+
             L("   Esc pauses the timer.|   Esc untuk menjeda waktu."),22,ink);
-        if(section==0 && Button(80,673,240,59,L("Edit tests|Ubah tes"),tea,ink,21,3)) page=Page.Plan;
+        if(story!=null){
+            if(Button(80,673,240,59,L("Pause story|Jeda cerita"),tea,ink,21)) PauseStory();
+        }else if(section==0 && Button(80,673,240,59,L("Edit tests|Ubah tes"),tea,ink,21,3)) page=Page.Plan;
         if(Button(545,673,330,59,L("Start timer|Mulai tes"),yellow,ink,23,2)) Resume();
         Note(L("“Take your time. We deduct it from your lunch break.”|“Santai saja. Waktunya dipotong dari jam makan siang.”"));
     }
@@ -254,15 +263,18 @@ public sealed partial class Interview : MonoBehaviour
         NewWord();
         if(++section<rounds.Count){current=rounds[section];page=Page.Brief;return;}
         file=error="";
-        try {file=Report.Save(Folder,test,applicant,rounds);}
+        try {file=Report.Save(Folder,test,story?.name??applicant,rounds);}
         catch(Exception e){error=e.Message;Debug.LogWarning(error);}
-        page=Page.Results;
+        if(story!=null){
+            story.Score(test,rounds);
+            EnterBeat();
+        }else page=Page.Results;
     }
     void Pause()
     {
         Header(L("ON BREAK|ISTIRAHAT"),L("Timer paused|Waktu dijeda"));
         Label(80,251,780,182,L("Leaving now discards this attempt. Finished reports stay on this device.|Keluar sekarang akan membatalkan sesi ini. Laporan yang sudah selesai tetap tersimpan di perangkat."),28,ink);
-        if(Button(80,626,316,66,L("Discard attempt|Batalkan sesi"),brick,paper))page=Page.Home;
+        if(Button(80,626,316,66,story==null?L("Discard attempt|Batalkan sesi"):L("Quit story|Keluar dari cerita"),brick,paper))LeaveStory(Page.Home);
         if(Button(548,626,326,66,L("Resume|Lanjutkan"),yellow,ink,24,2))Resume();
     }
     void Confirm()
