@@ -1,0 +1,72 @@
+A0|Doctor : stethoscope = tailor : ?|Needle|Fabric|Shirt|Shop|Match the profession to a tool of the trade.
+A0|Hot : cold = bright : ?|Dark|Lamp|Noon|Light|The second term is the opposite of the first.
+A0|Book : library = painting : ?|Gallery|Brush|Painter|Canvas|Both places house collections of the first item.
+A0|Hunger : eat = thirst : ?|Drink|Water|Glass|Fresh|Choose the action that satisfies the need.
+A0|Fish : fins = bird : ?|Wings|Beak|Nest|Feet|Fins propel a swimming fish as wings propel a flying bird.
+A0|Paper : wood = cheese : ?|Milk|Bread|Cow|Butter|The product is made from the second material.
+A0|Clock : time = thermometer : ?|Temperature|Fever|Glass|Mercury|Choose the quantity measured by the instrument.
+A0|Teacher : school = judge : ?|Court|Law|Gavel|Prison|Match the profession to its usual workplace.
+A0|Car : garage = plane : ?|Hangar|Pilot|Gate|Runway|Both are buildings that shelter the vehicle.
+A0|Seed : plant = egg : ?|Chick|Coop|Nest|Shell|A seed grows into a plant and a chick hatches from an egg.
+A0|Ear : hear = eye : ?|See|Glasses|Colour|Face|Match the organ to its sense.
+A0|Rain : wet = fire : ?|Hot|Wood|Smoke|Red|Choose the physical condition produced by contact.
+A1|Architect : blueprint = director : ?|Script|Camera|Actor|Stage|Both follow a written or drawn plan.
+A1|Inflation : purchasing power = drought : ?|Crop yield|Raincoat|Field|Soil type|The first tends to reduce the second.
+A1|Compass : direction = scale : ?|Weight|Market|Metal|Price|Both instruments indicate the second quantity.
+A1|Stanza : poem = scene : ?|Play|Writer|Dialogue|Audience|The first is a structural unit of the second.
+A1|Training : skill = rehearsal : ?|Fluency|Coach|Schedule|Stage|Practice develops the second quality.
+A1|Prologue : epilogue = foundation : ?|Roof|Wall|Stone|House|Match the two ends of a structure.
+A1|Auditor : accounts = editor : ?|Manuscript|Publisher|Ink|Reader|The professional reviews the second item.
+A1|Rust : iron = rot : ?|Wood|Water|Termite|Paint|Both identify deterioration of a material.
+A1|Hypothesis : study = design : ?|Construction|Engineer|Result|Concrete|The first guides the subsequent process.
+A1|Delta : river = crater : ?|Volcano|Coast|Forest|Ocean current|Match the landform to the feature that produces it.
+A1|Catalyst : reaction = inspiration : ?|Creation|Artist|Exhibition|Colour|Each helps set a process in motion.
+A1|Monopoly : competition = silence : ?|Sound|Music score|Audience|Sleep|In each case the second element is absent.
+A1|Shortfall : funds = dehydration : ?|Body fluids|Exercise|Sweat glands|Heat|Identify what is in short supply.
+A1|Synopsis : novel = abstract : ?|Research paper|Researcher|Bibliography|Page|The first summarizes the second.
+A2|Obsolescence : technology = atrophy : ?|Muscle|Prescription|Energy|Gym|Match a form of decline to its typical subject.
+A2|Empirical : observation = deductive : ?|Premises|Experiment|Measurements|Opinion|Deductive conclusions follow from premises.
+A2|Apocryphal : authenticity = ambiguous : ?|Clarity|Truth|Speed|Length|The adjective casts doubt on the second quality.
+A2|Stagnation : growth = inertia : ?|Change in motion|Speed|Energy|Friction|Inertia resists changes in motion.
+A2|Paradigm : framework = algorithm : ?|Procedure|Computer|Number|Keyboard|An algorithm defines a stepwise procedure.
+A2|Redundancy : efficiency = bias : ?|Objectivity|Fact|Statistics|Survey|Each can compromise the second quality.
+A2|Synthesis : analysis = integration : ?|Fragmentation|Collaboration|Structure|System|Combining parts is paired with separating them.
+A2|Mitigation : risk = reconciliation : ?|Discrepancy|Ledger|Process|Accountant|Each action addresses a particular problem.
+A2|Precedent : law = benchmark : ?|Performance evaluation|Profit|Competitor|Capital|Both provide a reference in the named field.
+A2|Epistemology : knowledge = ethics : ?|Morality|Litigation|History|Customs|Match the discipline to its central object of study.
+A2|Bottleneck : throughput = blockage : ?|Circulation|Factory|Liquid|Pipe|The obstacle restricts a flow.
+A2|Explicit : stated = implicit : ?|Implied|Concealed|Brief|False|Each pair consists of equivalent meanings.
+A2|Correlation : causation = symptom : ?|Underlying cause|Remedy|Consultation|Patient|An observation alone cannot establish its cause.
+A2|Liquidity : short-term payment = solvency : ?|Long-term obligations|Sales growth|Tax rate|Share price|Solvency concerns meeting obligations over time.
+A2|Pragmatist : utility = idealist : ?|Principle|Revenue|Reality|Compromise|Choose the criterion most valued by the person.
+A2|Dichotomy : two categories = continuum : ?|Unbroken range|Two extremes only|Single point|Empty set|A continuum includes the values between extremes.
+P0|At Grim & Co., high-potential staff spent six months in other departments. Participants solved cross-team problems 32% faster after seeing the constraints their colleagues faced. Placements consisting only of filing often fell short. The next group will have mentors and a project due on day 90.
+R0|What is the main recommendation?|Give rotations clear assignments and support.|Cancel all rotations.|Move everyone every 90 days.|Reduce all paperwork by 32%.|Mentors and a concrete goal address the limits of filing alone.
+R0|What is due on day 90?|A project|A resignation|A pay review|A department transfer|The last sentence gives the deadline.
+R0|Which claim lacks support?|Training costs fell by 32%.|Participants saw other teams' constraints.|Some placements fell short.|Rotations lasted six months.|The percentage measures problem-solving speed.
+P1|Teams in six time zones started sharing short written briefs before meetings. Weekly meeting time fell by up to 40%. For sensitive disputes, managers still ask for a live discussion because tone is easy to misread in writing.
+R1|Which practice fits this policy?|Send context first and discuss disputes live.|Abolish meetings.|Stop writing briefs.|Move everyone to one time zone.|The text assigns different roles to the two formats.
+R1|Why keep live discussion?|To clarify tone|To record attendance|To cut salaries|To avoid reading|The final sentence points to possible misunderstandings.
+R1|What decreased?|Weekly meeting time|Weekly output|Number of time zones|Number of managers|The reduction of up to 40% concerns time.
+P2|Recruiters posted a salary range on half of their listings. Those roles attracted fewer applications but more applicants who accepted the stated pay. The company has yet to compare how long the new hires stay.
+R2|What trade-off was observed?|Lower volume and better pay alignment|Higher volume and lower pay|More interviews and higher costs|Lower turnover and less training|Fewer people applied, but more accepted the range.
+R2|What remains unknown?|Retention|What recruiters posted|Whether applications dropped|Which share of listings changed|Length of employment has yet to be compared.
+R2|How many listings showed the range?|Half|All|One quarter|None|The opening sentence specifies half.
+P3|Attendance at a service desk stayed high even as errors rose. Interviews revealed that several staff were working through breaks to meet a response target. The supervisor restored protected breaks and will track both errors and response times for a month before deciding whether to change the target.
+R3|What did attendance alone fail to show?|Staff were skipping breaks.|The desk was closed.|Targets were abolished.|Interviews were cancelled.|The interviews revealed the hidden pressure.
+R3|Which data will guide the decision?|Errors and response times|Pay and seniority|Recruitment costs|Attendance alone|The supervisor names two measures in the final sentence.
+R3|Which conclusion is premature?|Restoring breaks has solved the problem.|Errors rose.|A target exists.|Staff were interviewed.|The effect is still being measured.
+P4|A dashboard showed a drop in store sales after a change in opening hours. Local staff reported a simultaneous road closure that affected only two branches. Management postponed a company-wide reversal until analysts could compare affected stores with similar branches elsewhere.
+R4|What complicates the interpretation?|Two changes happened together.|The dashboard was deleted.|All stores closed.|Sales increased.|Road access and opening hours both changed.
+R4|Which comparison helps isolate the road closure?|Similar stores with and without roadworks|Two closed roads|Salaries across teams|Annual rent alone|Comparable branches offer a way to separate local effects.
+R4|What did management defer?|Reversing the hours everywhere|Collecting sales data|Closing the road|Hiring analysts|The decision was postponed pending comparison.
+P5|The claims team used to track 18 performance indicators. Agents rushed to close files to meet one target, only to reopen many of them later. A pilot replaced the list with four measures, including the share of cases resolved without reopening. In the first month, closures fell but repeat contacts also declined. No data on customer satisfaction was collected.
+R5|Why was the old measure misleading?|Closing a file did not guarantee resolution.|No files were closed.|Agents lacked targets.|It measured satisfaction directly.|Reopenings inflated the apparent number of resolutions.
+R5|Which measure addresses that distortion?|Cases resolved without reopening|Total emails sent|Number of agents|Hours logged|This measure distinguishes durable resolutions.
+R5|Which claim cannot be inferred?|Customers were happier.|Repeat contacts fell.|Four measures were used.|Closures fell.|Satisfaction was never measured.
+R5|What best describes the first month?|Lower recorded volume and fewer repeat contacts|Higher volume on all measures|No observable change|A rise in repeat contacts|Both closure counts and repeat contacts declined.
+P6|An engineering team introduced a rule that failed trials must be reviewed without naming individuals in the minutes. Teams still had to publish the original target and the observed outcome. More failed trials were reported after the change. The director warned that the increase could reflect better reporting rather than a rise in failure rates.
+R6|What does the rule preserve?|Accountability for results|Public rankings|Anonymity of all data|Guaranteed success|Targets and outcomes remain visible.
+R6|What could explain the higher count?|More willingness to report|A ban on trials|A smaller reporting window|Removal of all targets|The director identifies reporting behaviour as a possible explanation.
+R6|Which response fits the rule?|Compare results with targets without naming staff.|Publish a list of culprits.|Erase the original target.|Suppress failed trials.|This keeps evidence available while protecting individual identities.
+R6|What would help assess the actual failure rate?|Consistent records of all trials and failures|Names of reviewers|Number of meetings alone|Team salaries|A rate requires both a reliable failure count and a total.

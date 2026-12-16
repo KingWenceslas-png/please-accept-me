@@ -1,0 +1,145 @@
+P0|Sejumlah perusahaan manufaktur dan teknologi kini menjalankan program rotasi lintas divisi selama enam bulan bagi karyawan berpotensi tinggi. Evaluasi internal menunjukkan bahwa peserta rotasi memiliki kemampuan pemecahan masalah lintas fungsi 32% lebih cepat karena memahami hambatan divisi lain secara langsung. Namun, program ini kerap gagal mencapai sasaran apabila divisi penerima hanya menugaskan pekerjaan administratif ringan tanpa menetapkan mentor maupun target capaian 90 hari. Oleh sebab itu, rotasi kerja baru efektif bila dirancang sebagai penugasan terstruktur dengan indikator pembelajaran yang jelas.
+R0|Apa gagasan utama yang paling tepat untuk paragraf dalam memo?|Rotasi lintas divisi mempercepat pemecahan masalah lintas fungsi bila didukung penugasan terstruktur, mentor, dan target jelas|Rotasi kerja sebaiknya dihentikan karena hanya berisi pekerjaan administratif|Semua karyawan wajib berpindah divisi setiap 90 hari|Kecepatan kerja naik 32% karena berkurangnya tugas administratif|Paragraf menyeimbangkan manfaat rotasi dengan syarat keberhasilannya (mentor & target 90 hari).
+R0|Langkah mana yang paling selaras dengan saran pada kalimat terakhir teks?|Menunjuk mentor di divisi tujuan dan menyepakati proyek nyata dengan evaluasi 90 hari sebelum rotasi dimulai|Membiarkan peserta hanya mengamati rapat selama enam bulan|Memindahkan peserta ke divisi baru setiap dua minggu|Menghapus seluruh evaluasi selama masa rotasi|Struktur tugas nyata, mentor, dan target 90 hari langsung menjawab syarat efektivitas.
+R0|Pernyataan manakah yang TIDAK didukung oleh informasi dalam teks?|Biaya pelatihan perusahaan turun sebesar 32% setelah menerapkan rotasi lintas divisi|Peserta rotasi memahami hambatan divisi lain secara langsung|Ketiadaan mentor dapat menghambat sasaran program rotasi|Durasi rotasi yang dicontohkan berlangsung enam bulan|Angka 32% merujuk pada kecepatan pemecahan masalah, bukan penurunan biaya pelatihan.
+P1|Tim produk yang tersebar di beberapa zona waktu semakin mengandalkan komunikasi asinkron melalui dokumen ringkas tertulis sebelum mengadakan rapat tatap muka daring. Pendekatan ini terbukti memangkas durasi rapat mingguan hingga 40% karena peserta sudah membaca konteks masalah dan data pendukung sebelumnya. Meski begitu, riset organisasi memperlihatkan bahwa topik yang melibatkan perbedaan pendapat tajam atau keputusan strategis berisiko tinggi tetap membutuhkan diskusi langsung agar nada bicara dan kekhawatiran tiap pihak tidak disalahartikan. Dengan demikian, komunikasi asinkron ideal untuk berbagi informasi, sementara rapat langsung difokuskan pada penyelarasan keputusan penting.
+R1|Simpulan yang paling akurat berdasarkan teks dalam memo adalah...|Komunikasi asinkron efektif mempercepat penyampaian informasi pra-rapat, sementara rapat langsung tetap penting untuk keputusan strategis dan isu sensitif|Rapat daring tidak lagi diperlukan setelah ada dokumen tertulis|Tim satu zona waktu tidak mendapat manfaat komunikasi asinkron|Dokumen tertulis selalu menimbulkan kesalahpahaman nada bicara|Teks membagi fungsi: asinkron untuk berbagi konteks/data, rapat langsung untuk keputusan berisiko tinggi.
+R1|Dalam konteks teks, apa makna "komunikasi asinkron"?|Pertukaran informasi tertulis yang dibaca dan ditanggapi tanpa harus hadir serentak pada waktu yang sama|Rapat video panjang wajib serentak seluruh divisi|Pelaporan otomatis khusus pimpinan puncak|Diskusi informal tanpa catatan tertulis|Digunakan tim lintas zona waktu lewat dokumen ringkas sebelum rapat.
+R1|Manakah pernyataan yang TIDAK sesuai dengan isi paragraf?|Komunikasi asinkron meningkatkan durasi rapat mingguan sebesar 40%|Membaca data pendukung sebelum rapat memperpendek rapat mingguan|Perbedaan pendapat tajam berisiko disalahartikan bila hanya tertulis|Rapat langsung difokuskan pada keputusan penting|Teks menyatakan durasi rapat terpangkas (berkurang) 40%, bukan meningkat.
+P2|Mencantumkan rentang gaji secara terbuka pada lowongan kerja mulai menjadi standar baru di berbagai industri. Analisis terhadap 15.000 proses rekrutmen memperlihatkan bahwa lowongan dengan rentang gaji jelas menerima lamaran yang lebih relevan dan memangkas tingkat pembatalan kandidat di tahap akhir hingga 35%. Namun, keterbukaan eksternal ini sering memicu gejolak internal apabila perusahaan belum membenahi ketimpangan gaji antarkaryawan lama dengan jabatan setara. Karena itu, praktisi kompensasi menekankan bahwa audit kesetaraan gaji internal harus dilakukan sebelum perusahaan membuka rentang gaji ke publik.
+R2|Gagasan utama paragraf dalam memo adalah...|Transparansi rentang gaji meningkatkan efisiensi rekrutmen, tetapi perlu didahului pembenahan kesetaraan gaji internal|Perusahaan sebaiknya selalu merahasiakan rentang gaji|Mencantumkan rentang gaji otomatis menghapus seluruh ketimpangan gaji|Kandidat hanya melamar pada perusahaan dengan 15.000 lowongan|Menyeimbangkan manfaat eksternal transparansi dengan prasyarat audit gaji internal.
+R2|Langkah awal paling tepat sebelum membuka rentang gaji ke publik adalah...|Meninjau dan menyelaraskan struktur gaji karyawan lama pada level jabatan setara|Memublikasikan rentang gaji tertinggi saja agar pelamar membludak|Melarang karyawan lama membaca iklan lowongan kerja|Menghapus tahap negosiasi gaji tanpa meninjau struktur internal|Sesuai kalimat terakhir: audit kesetaraan gaji internal harus dilakukan terlebih dahulu.
+R2|Pernyataan manakah yang TIDAK didukung oleh teks?|Transparansi rentang gaji menaikkan rata-rata gaji karyawan lama sebesar 35%|Lowongan transparan menarik pelamar yang lebih relevan|Pembatalan kandidat tahap akhir turun hingga 35%|Ketimpangan internal dapat memicu gejolak saat gaji dibuka ke publik|Angka 35% adalah penurunan pembatalan kandidat, bukan kenaikan gaji karyawan lama.
+P3|Tidak semua kelelahan kerja tampak melalui absensi atau penurunan kehadiran di kantor. Banyak profesional mengalami "kelelahan tersembunyi": mereka tetap memenuhi jadwal rapat dan mengumpulkan tugas sebelum tenggat, tetapi berhenti mengajukan ide perbaikan dan menghindari inisiatif baru. Kondisi ini biasanya muncul akibat beban lembur berulang tanpa pemulihan yang memadai serta ekspektasi respons pesan di luar jam kerja. Jika dibiarkan, kualitas keputusan strategis dan kreativitas tim perlahan merosot jauh sebelum karyawan memutuskan mengundurkan diri.
+R3|Simpulan yang paling tepat untuk paragraf dalam memo adalah...|Kelelahan kerja dapat tersembunyi di balik kepatuhan jadwal, namun perlahan menggerus inisiatif dan kualitas keputusan tim|Kehadiran penuh di kantor menjamin karyawan bebas kelelahan|Lembur berulang tidak memengaruhi kreativitas selama tenggat tercapai|Karyawan yang pasif pasti segera mengundurkan diri pekan depan|Fokus pada dampak tersembunyi burnout terhadap inisiatif & kualitas keputusan.
+R3|Indikator awal paling mungkin pada karyawan yang mengalami kelelahan tersembunyi adalah...|Tugas rutin tetap tepat waktu, tetapi ia menjadi pasif dan berhenti mengajukan gagasan perbaikan|Sering absen tanpa kabar selama beberapa pekan|Selalu terlambat rapat dan menolak seluruh tugas|Makin sering mengusulkan proyek di luar jam kerja|Dijelaskan langsung di kalimat kedua.
+R3|Faktor apa yang secara eksplisit disebut sebagai pemicu kondisi tersebut?|Beban lembur berulang tanpa pemulihan dan ekspektasi respons pesan di luar jam kerja|Kurangnya jumlah ruang rapat di kantor|Larangan bekerja dari rumah sama sekali|Perbedaan latar belakang pendidikan tim|Disebutkan eksplisit pada kalimat ketiga.
+P4|Penggunaan dasbor analitik membuat pimpinan perusahaan dapat memantau tren penjualan secara waktu nyata hingga tingkat cabang. Namun, ketergantungan penuh pada angka agregat tanpa verifikasi lapangan berisiko melahirkan keputusan yang keliru. Sebagai contoh, penurunan transaksi di satu cabang ritel dapat terbaca di dasbor sebagai kegagalan promosi, padahal penyebab sebenarnya adalah perbaikan jalan di depan toko selama tiga pekan. Oleh karena itu, organisasi yang matang memadukan ketajaman data kuantitatif dengan masukan kualitatif dari staf garis depan.
+R4|Gagasan utama paragraf tersebut adalah...|Keputusan bisnis yang akurat memadukan data analitik kuantitatif dengan pemahaman konteks lapangan|Dasbor analitik sering salah menghitung angka penjualan|Masukan kualitatif sebaiknya menggantikan seluruh laporan data|Penurunan transaksi ritel selalu disebabkan perbaikan jalan|Menggarisbawahi sinergi data kuantitatif + konteks kualitatif garis depan.
+R4|Apa risiko terbesar bila manajemen hanya mengandalkan dasbor pada contoh kasus di teks?|Salah mengalokasikan anggaran promosi ulang padahal akar masalahnya adalah akses jalan sementara|Dasbor berhenti memperbarui data waktu nyata|Staf cabang tak bisa melihat jam operasional|Biaya perbaikan jalan dibebankan ke pelanggan|Salah diagnosis penyebab menghasilkan tindakan korektif yang tidak tepat sasaran.
+R4|Pernyataan manakah yang TIDAK didukung oleh teks?|Sebagian besar staf garis depan menolak penggunaan dasbor analitik karena terlalu rumit|Dasbor dapat memantau tren penjualan hingga tingkat cabang|Angka agregat tanpa konteks lapangan dapat memicu kesimpulan keliru|Perbaikan jalan dalam contoh berlangsung tiga pekan|Teks tidak pernah menyebut penolakan staf terhadap dasbor.
+P5|Untuk memastikan seluruh aspek bisnis terpantau, beberapa organisasi membebani satu divisi dengan lima belas hingga dua puluh indikator kinerja utama (KPI) sekaligus. Alih-alih mendorong keunggulan, daftar indikator yang terlalu panjang justru memecah fokus karyawan karena semua hal tampak sama pentingnya. Akibatnya, tim cenderung mengejar target yang paling mudah dicapai secara administratif demi mengamankan nilai laporan, sementara sasaran strategis yang berdampak besar terabaikan. Sebaliknya, organisasi berkinerja tinggi biasanya membatasi KPI inti menjadi tiga sampai lima metrik terpenting yang saling berkaitan langsung dengan kepuasan pelanggan dan pertumbuhan bisnis.
+R5|Apa gagasan utama yang disampaikan penulis dalam paragraf tersebut?|Terlalu banyak KPI mengaburkan prioritas, sehingga membatasi 3–5 KPI inti strategis jauh lebih efektif|Organisasi sebaiknya menghapus seluruh sistem KPI|Semakin banyak KPI semakin mudah memantau pertumbuhan|Karyawan hanya memahami indikator administratif|Mengontraskan bahaya 15–20 KPI dengan efektivitas 3–5 KPI inti.
+R5|Perilaku apa yang muncul ketika tim dibebani terlalu banyak KPI sekaligus?|Mengejar target administratif yang mudah dicapai dibanding sasaran strategis berdampak besar|Otomatis memilih 3 KPI sendiri tanpa persetujuan|Berhenti membuat laporan bulanan|Kepuasan pelanggan otomatis melonjak tajam|Disebutkan langsung pada kalimat ketiga.
+R5|Prinsip organisasi berkinerja tinggi dalam merancang KPI menurut teks adalah...|Selektif memilih 3–5 metrik inti yang terhubung langsung ke pelanggan dan pertumbuhan|Menambah KPI baru tiap muncul keluhan kecil|Memisahkan KPI dari kepuasan pelanggan|Menetapkan minimal 15 KPI agar detail tak terlewat|Sesuai kalimat terakhir paragraf.
+R5|Kepala divisi mengelola 18 KPI tetapi penjualan stagnan. Langkah pertama paling selaras dengan teks adalah...|Memangkas daftar KPI menjadi 3–5 indikator paling berdampak pada pelanggan dan pertumbuhan|Menambah 2 KPI kecepatan pengisian laporan|Membagi 18 KPI agar tiap orang mengurus satu KPI berbeda|Menghapus pengukuran kinerja selama setahun|Menerapkan langsung rekomendasi pembatasan KPI inti.
+P6|Banyak pemimpin berharap timnya rajin berinovasi, tetapi tanpa sadar memadamkan gagasan baru melalui reaksi defensif setiap kali ada usulan yang belum sempurna. Riset perilaku organisasi menunjukkan bahwa tim paling inovatif bukan yang berisi individu paling pintar secara terpisah, melainkan tim dengan "keamanan psikologis" tinggi—yaitu keyakinan bersama bahwa anggota tidak akan dipermalukan saat mengajukan pertanyaan kritis, mengakui kekeliruan awal, atau mencoba pendekatan baru. Keamanan psikologis bukan berarti menurunkan standar kinerja; justru sebaliknya, standar tinggi tetap dijaga sambil memberi ruang belajar yang terbuka dari eksperimen yang gagal.
+R6|Apa gagasan utama paragraf tersebut?|Keamanan psikologis—ruang aman bertanya dan bereksperimen tanpa menurunkan standar—adalah fondasi inovasi tim|Tim berisi individu pintar selalu gagal berinovasi|Keamanan psikologis mengharuskan penghapusan target kinerja|Usulan belum sempurna dilarang disampaikan di rapat|Menjelaskan definisi keamanan psikologis, dampaknya pada inovasi, dan standar yang tetap tinggi.
+R6|Perilaku pemimpin seperti apa yang tanpa sadar mematikan inovasi menurut teks?|Bereaksi defensif setiap kali ada gagasan awal yang belum sempurna|Menetapkan standar kinerja tinggi|Meninjau pelajaran dari eksperimen gagal|Menggabungkan anggota lintas keahlian|Disebutkan langsung di kalimat pertama.
+R6|Hubungan antara keamanan psikologis dan standar kinerja menurut teks adalah...|Berjalan beriringan: standar tinggi tetap dijaga sambil memberi ruang belajar dari eksperimen|Saling bertentangan karena membuat tim santai|Standar hanya berlaku jika eksperimen 100% sukses|Keamanan psikologis menggantikan evaluasi kinerja|Ditegaskan pada kalimat penutup.
+R6|Saat uji coba fitur gagal, respons manajer yang mencerminkan keamanan psikologis tinggi adalah...|Membedah data penyebab kegagalan secara objektif bersama tim untuk perbaikan berikutnya tanpa menyalahkan personal|Menghentikan semua uji coba di masa depan|Menegur penggagas ide di depan forum besar|Menganggap target sudah tercapai agar tim senang|Objektif pada data menjaga standar tinggi sekaligus rasa aman untuk belajar.
+A0|DOKTER : STETOSKOP = PENJAHIT : ...|Jarum|Kain|Baju|Toko|Dokter menggunakan stetoskop; penjahit menggunakan jarum.
+A0|PANAS : DINGIN = TERANG : ...|Gelap|Lampu|Siang|Cahaya|Hubungan lawan kata (antonim): panas ↔ dingin, terang ↔ gelap.
+A0|BUKU : PERPUSTAKAAN = LUKISAN : ...|Galeri|Kuas|Pelukis|Kanvas|Buku dikoleksi di perpustakaan; lukisan dipamerkan di galeri.
+A0|LAPAR : MAKAN = HAUS : ...|Minum|Air|Gelas|Segar|Lapar diatasi dengan makan; haus diatasi dengan minum.
+A0|IKAN : SIRIP = BURUNG : ...|Sayap|Paruh|Sarang|Bulu|Ikan bergerak dengan sirip; burung terbang dengan sayap.
+A0|KERTAS : POHON = KEJU : ...|Susu|Roti|Sapi|Mentega|Kertas dibuat dari pohon; keju dibuat dari susu.
+A0|JAM : WAKTU = TERMOMETER : ...|Suhu|Demam|Kaca|Panas|Jam mengukur waktu; termometer mengukur suhu.
+A0|GURU : SEKOLAH = HAKIM : ...|Pengadilan|Hukum|Palu|Penjara|Guru bertugas di sekolah; hakim bertugas di pengadilan.
+A0|MOBIL : GARASI = PESAWAT : ...|Hanggar|Bandara|Pilot|Landasan|Mobil disimpan di garasi; pesawat disimpan di hanggar.
+A0|BIJI : TUMBUHAN = TELUR : ...|Ayam|Kandang|Sarang|Cangkang|Tumbuhan tumbuh dari biji; ayam menetas dari telur.
+A0|TELINGA : MENDENGAR = MATA : ...|Melihat|Kacamata|Warna|Wajah|Telinga berfungsi mendengar; mata berfungsi melihat.
+A0|HUJAN : BASAH = API : ...|Panas|Kayu|Asap|Merah|Hujan menimbulkan basah; api menimbulkan panas.
+A1|ARSITEK : DENAH = SUTRADARA : ...|Skenario|Kamera|Aktor|Panggung|Arsitek bekerja berpanduan denah; sutradara bekerja berpanduan skenario.
+A1|INFLASI : DAYA BELI = KEKERINGAN : ...|Hasil Panen|Hujan|Sawah|Waduk|Inflasi menurunkan daya beli; kekeringan menurunkan hasil panen.
+A1|KOMPAS : ARAH = NERACA : ...|Massa|Pasar|Logam|Harga|Kompas menentukan arah; neraca mengukur massa/berat.
+A1|BAIT : PUISI = ADEGAN : ...|Drama|Penulis|Dialog|Penonton|Puisi tersusun dari bait; drama tersusun dari adegan.
+A1|VAKSIN : IMUNITAS = LATIHAN : ...|Keterampilan|Pelatih|Jadwal|Lapangan|Vaksin membentuk imunitas; latihan membentuk keterampilan.
+A1|PROLOG : EPILOG = FONDASI : ...|Atap|Dinding|Batu|Rumah|Prolog di awal dan epilog di akhir; fondasi di bawah/awal dan atap di puncak/akhir.
+A1|AUDITOR : LAPORAN KEUANGAN = EDITOR : ...|Naskah|Penerbit|Tinta|Pembaca|Auditor memeriksa laporan keuangan; editor memeriksa naskah.
+A1|KARAT : BESI = LAPUK : ...|Kayu|Air|Rayap|Cat|Karat merusak besi; lapuk merusak kayu.
+A1|HIPOTESIS : PENELITIAN = RANCANGAN : ...|Konstruksi|Insinyur|Hasil|Beton|Hipotesis mendasari penelitian; rancangan mendasari konstruksi.
+A1|DELTA : SUNGAI = BUKIT PASIR : ...|Gurun|Angin|Pantai|Batu|Delta terbentuk di muara sungai; bukit pasir terbentuk di gurun.
+A1|KATALIS : REAKSI = INSPIRASI : ...|Karya|Seniman|Pameran|Warna|Katalis mempercepat reaksi; inspirasi memicu lahirnya karya.
+A1|MONOPOLI : PERSAINGAN = ANARKI : ...|Aturan|Negara|Rakyat|Konflik|Monopoli meniadakan persaingan; anarki meniadakan aturan.
+A1|DEFISIT : ANGGARAN = DEHIDRASI : ...|Cairan Tubuh|Olahraga|Keringat|Panas|Defisit adalah kekurangan anggaran; dehidrasi adalah kekurangan cairan tubuh.
+A1|SINOPSIS : NOVEL = ABSTRAK : ...|Jurnal Ilmiah|Peneliti|Daftar Pustaka|Halaman|Sinopsis merangkum novel; abstrak merangkum jurnal ilmiah.
+A2|OBSOLESENSI : TEKNOLOGI = ATROFI : ...|Otot|Tulang|Obat|Energi|Obsolesensi adalah keusangan teknologi; atrofi adalah penyusutan otot karena tak terpakai.
+A2|EMPIRIS : OBSERVASI = DEDUKTIF : ...|Premis|Eksperimen|Data|Opini|Pengetahuan empiris bertumpu pada observasi; penalaran deduktif bertumpu pada premis.
+A2|APOKRIFAL : KEASLIAN = AMBIGU : ...|Kejelasan Makna|Kebenaran|Kecepatan|Panjang|Apokrifal meragukan keaslian; ambigu mengaburkan kejelasan makna.
+A2|STAGNASI : PERTUMBUHAN = INERSIA : ...|Perubahan Gerak|Kecepatan|Energi|Gesekan|Stagnasi menghambat pertumbuhan; inersia mempertahankan keadaan dari perubahan gerak.
+A2|PARADIGMA : KERANGKA BERPIKIR = ALGORITMA : ...|Langkah Pemecahan|Komputer|Angka|Kode|Paradigma adalah kerangka berpikir; algoritma adalah urutan langkah pemecahan.
+A2|REDUNDANSI : EFISIENSI = BIAS : ...|Objektivitas|Fakta|Statistik|Survei|Redundansi mengurangi efisiensi; bias mengurangi objektivitas.
+A2|SINTESIS : ANALISIS = INTEGRASI : ...|Fragmentasi|Kolaborasi|Struktur|Sistem|Sintesis (penyatuan) lawan dari analisis (penguraian); integrasi lawan dari fragmentasi.
+A2|MITIGASI : RISIKO = KALIBRASI : ...|Akurasi Alat|Mesin|Kerusakan|Biaya|Mitigasi mengendalikan risiko; kalibrasi menyelaraskan akurasi alat.
+A2|PRESEDEN : HUKUM = BENCHMARK : ...|Standar Kinerja|Laba|Kompetitor|Modal|Preseden menjadi acuan dalam hukum; benchmark menjadi acuan standar kinerja bisnis.
+A2|EPISTEMOLOGI : PENGETAHUAN = ETIKA : ...|Moralitas|Hukum|Sejarah|Budaya|Epistemologi mengkaji pengetahuan; etika mengkaji moralitas.
+A2|BOTTLENECK : ALUR PRODUKSI = PENYUMBATAN : ...|Sirkulasi|Pabrik|Cairan|Pipa|Bottleneck menghambat alur produksi; penyumbatan menghambat sirkulasi.
+A2|EKSPLISIT : TERSURAT = IMPLISIT : ...|Tersirat|Tertutup|Singkat|Salah|Eksplisit berarti tersurat; implisit berarti tersirat.
+A2|KORELASI : KAUSALITAS = GEJALA : ...|Penyebab|Obat|Penyakit|Pasien|Korelasi belum tentu kausalitas, sebagaimana gejala berbeda dari penyebab utama.
+A2|LIKUIDITAS : KAS = SOLVABILITAS : ...|Kewajiban Jangka Panjang|Penjualan|Pajak|Dividen|Likuiditas mengukur kecukupan kas jangka pendek; solvabilitas mengukur kemampuan memenuhi kewajiban jangka panjang.
+A2|PRAGMATIS : KEGUNAAN = IDEALIS : ...|Prinsip Sempurna|Keuntungan|Realita|Kompromi|Pragmatis berorientasi pada kegunaan praktis; idealis berorientasi pada prinsip sempurna.
+A2|DIKOTOMI : DUA BAGIAN = SPEKTRUM : ...|Rentang Berkelanjutan|Warna|Cahaya|Garis|Dikotomi membagi tegas menjadi dua; spektrum berupa rentang berkelanjutan.
+B+|I make a plan before starting a complicated task.|Saya selalu membuat daftar prioritas atau rencana kerja sebelum memulai tugas yang kompleks.
+B+|I can think clearly even when a deadline is close.|Saya tetap bisa berpikir jernih dan tenang ketika menghadapi tenggat waktu yang mendesak.
+B+|I feel energized by discussing ideas in a group.|Saya merasa berenergi saat berdiskusi aktif dan bertukar ide dengan banyak orang.
+B+|I consider a colleague's point of view before offering criticism.|Saya berusaha memahami sudut pandang rekan kerja terlebih dahulu sebelum memberikan kritik.
+B+|I enjoy learning new tools even when the old ones still work.|Saya antusias mempelajari cara kerja baru atau tools baru meskipun metode lama masih berjalan.
+B+|I check the details before handing over my work.|Saya memeriksa ulang detail pekerjaan saya agar meminimalkan kesalahan sebelum menyerahkannya.
+B-|Sudden changes of plan make me anxious or distracted.|Saya mudah merasa cemas atau kehilangan fokus jika terjadi perubahan rencana secara mendadak.
+B+|I feel comfortable starting conversations or leading a discussion.|Saya nyaman mengambil inisiatif untuk membuka percakapan atau memimpin diskusi kelompok.
+B+|I make time for teammates who are struggling with their workload.|Saya bersedia meluangkan waktu membantu rekan tim yang sedang kewalahan dengan tugasnya.
+B+|I enjoy looking for creative solutions when standard ones fail.|Saya senang mencari pendekatan kreatif ketika solusi standar tidak berhasil menyelesaikan masalah.
+B-|I put boring jobs off until the deadline is near.|Saya sering menunda pekerjaan yang kurang menarik hingga mendekati batas waktu pengumpulan.
+B+|I can look at criticism of my work objectively.|Ketika menerima umpan balik atau kritik atas pekerjaan saya, saya mampu menerimanya secara objektif.
+B-|I prefer to avoid speaking in front of a large audience.|Saya lebih memilih menghindari presentasi atau berbicara di depan forum besar apabila memungkinkan.
+B-|I tend to dig in during an argument even when tempers rise.|Dalam perdebatan kerja, saya cenderung mempertahankan pendapat saya dengan keras meski suasana tegang.
+B-|I feel uncomfortable working on a task without clear rules.|Saya merasa kurang nyaman jika harus bekerja pada tugas yang aturannya belum terstruktur pasti.
+B+|I follow through on commitments without supervision.|Saya menyelesaikan komitmen kerja saya secara konsisten meskipun tanpa pengawasan langsung.
+B-|Small mistakes stay on my mind and distract me from my next task.|Kesalahan kecil dalam pekerjaan sering membuat saya terus kepikiran dan mengganggu tugas berikutnya.
+B+|I find it easy to connect with new people at work.|Saya mudah membangun keakraban dengan orang baru di lingkungan kerja maupun acara profesional.
+B+|I seek common ground when teammates disagree.|Saya menjaga keselarasan kerja tim dan berusaha mencari jalan tengah saat ada perbedaan pendapat.
+B+|I am curious about ideas outside my field.|Saya tertarik mengeksplorasi perspektif lintas bidang di luar keahlian utama saya.
+B-|My desk or files get so messy that it is hard to find things.|Meja kerja, file digital, atau catatan tugas saya sering berantakan sehingga sulit dicari kembali.
+B+|I regain focus quickly after a disappointing result.|Saya cepat pulih kembali dan fokus mencari solusi setelah mengalami hasil yang kurang memuaskan.
+B-|A day packed with meetings drains my energy.|Terlalu banyak interaksi sosial atau rapat dalam sehari membuat energi saya cepat terkuras.
+B-|I doubt new colleagues' intentions until they prove themselves.|Saya cenderung bersikap skeptis terhadap niat baik rekan kerja baru sampai mereka membuktikannya.
+B-|I prefer predictable routines to experimental projects.|Saya lebih menyukai rutinitas kerja yang tetap dan dapat diprediksi dibanding proyek eksperimental.
+W0|TEAM|TIM
+W0|LEADER|PEMIMPIN
+W0|COMMUNICATION|KOMUNIKASI
+W0|TRUST|KEPERCAYAAN
+W0|COLLABORATION|KOLABORASI
+W0|SYNERGY|SINERGI
+W0|DISCUSSION|DISKUSI
+W0|DELEGATION|DELEGASI
+W0|CONFLICT|KONFLIK
+W0|DIFFERENCE|BEDA
+W0|EGO|EGO
+W0|BEHIND|TERTINGGAL
+W1|COLLEAGUE|REKAN
+W1|BOSS|ATASAN
+W1|SUPPORT|DUKUNGAN
+W1|APPRECIATION|APRESIASI
+W1|MENTOR|MENTOR
+W1|MANAGER|MANAJER
+W1|SENIOR|SENIOR
+W1|EMPATHY|EMPATI
+W1|CRITICISM|KRITIK
+W1|COMPETITION|PERSAINGAN
+W1|WARNING|TEGURAN
+W1|GOSSIP|GOSIP
+W2|CAREER|KARIER
+W2|SUCCESS|SUKSES
+W2|SALARY|GAJI
+W2|PROMOTION|PROMOSI
+W2|TARGET|TARGET
+W2|ACHIEVEMENT|PRESTASI
+W2|BONUS|BONUS
+W2|CHALLENGE|TANTANGAN
+W2|DEADLINE|DEADLINE
+W2|FAIL|GAGAL
+W2|OVERTIME|LEMBUR
+W2|FAILURE|KEGAGALAN
+W3|FAMILY|KELUARGA
+W3|HOME|RUMAH
+W3|HAPPY|BAHAGIA
+W3|TIME|WAKTU
+W3|DREAM|IMPIAN
+W3|PARENTS|ORANGTUA
+W3|VACATION|LIBURAN
+W3|REST|ISTIRAHAT
+W3|TIRED|LELAH
+W3|LONELY|SEPI
+W3|BORED|JENUH
+W3|PRESSURE|TEKANAN
